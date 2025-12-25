@@ -1,0 +1,7 @@
+/work
+**/*.vcd
+vsim.wlf
+/*/work
+**/*.v.bak
+**/*transcript
+**/*.out

@@ -1,0 +1,7 @@
+prev ff = 0000 0000
+curr data = 1111 1100
+without dbi: 6 flips
+with dbi: flips > N/2 --> ~curr data 
+            0000 0011
+            2 flips + inv_flag - 1
+            
